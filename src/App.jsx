@@ -1,12 +1,17 @@
 
+import { Outlet } from 'react-router'
 import './App.css'
+import Navbar from './pages/Navbar/Navbar'
+import Footer from './pages/Footer/Footer'
 
 function App() {
   
 
   return (
     <>
-     <h1 className='text-5xl'>humain islam rabbi</h1>
+     <Navbar></Navbar>
+     <Outlet></Outlet>
+     <Footer></Footer>
     </>
   )
 }

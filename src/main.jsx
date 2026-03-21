@@ -5,11 +5,28 @@ import {
   createBrowserRouter,
   RouterProvider,
 } from "react-router-dom";
-
+import App from './App';
+import Home from './pages/Home/Home';
+import AllApps from './pages/AllApps/AllApps';
+import appsData from '../public/appsData.json'
+import AppDetails from './pages/AppDetails/AppDetails';
+import MyInstallation from './pages/MyInstallation/MyInstallation';
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <div>Hello world!</div>,
+    element: <App></App>,
+    children : [
+      {
+        path: "/",
+        element: <Home></Home>
+      },{
+        path: "/apps", 
+        element: <AllApps />,
+        loader: () => appsData
+      },
+      { path: "/app/:id", element: <AppDetails />, loader: () => appsData },
+      { path: "/installation", element: <MyInstallation /> },
+    ]
   },
 ]);
 
