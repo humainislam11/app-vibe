@@ -11,10 +11,12 @@ import AllApps from './pages/AllApps/AllApps';
 import appsData from '../public/appsData.json'
 import AppDetails from './pages/AppDetails/AppDetails';
 import MyInstallation from './pages/MyInstallation/MyInstallation';
+import ErrorPage from './pages/ErrorPage/ErrorPage';
 const router = createBrowserRouter([
   {
     path: "/",
     element: <App></App>,
+    errorElement : <ErrorPage></ErrorPage>,
     children : [
       {
         path: "/",

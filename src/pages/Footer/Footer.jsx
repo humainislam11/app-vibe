@@ -2,14 +2,12 @@ import { Link } from "react-router-dom";
 import { Github, Twitter, Linkedin, Mail, Heart } from "lucide-react";
 
 const Footer = () => {
-  const currentYear = new Date().getFullYear();
 
   return (
     <footer className="bg-gray-900 text-white pt-12 pb-6 mt-auto">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-8">
           
-          {/* Brand Section */}
           <div className="col-span-1 md:col-span-1">
             <Link to="/" className="flex items-center gap-2 mb-4">
               <div className="bg-blue-600 p-2 rounded-lg">
@@ -22,7 +20,6 @@ const Footer = () => {
             </p>
           </div>
 
-          {/* Quick Links */}
           <div>
             <h3 className="text-lg font-semibold mb-4 text-blue-400">Quick Links</h3>
             <ul className="space-y-2 text-sm text-gray-400">
@@ -32,7 +29,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Contact & Support */}
           <div>
             <h3 className="text-lg font-semibold mb-4 text-blue-400">Support</h3>
             <ul className="space-y-2 text-sm text-gray-400">
@@ -42,7 +38,6 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Social Media */}
           <div>
             <h3 className="text-lg font-semibold mb-4 text-blue-400">Follow Us</h3>
             <div className="flex gap-4">
@@ -59,11 +54,10 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Bottom Bar */}
         <div className="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
-          <p>© {currentYear} AppVibe. All rights reserved.</p>
+          <p>© 2026 AppVibe. All rights reserved.</p>
           <p className="flex items-center gap-1 mt-4 md:mt-0">
-            Made with <Heart size={14} className="text-red-500 fill-red-500" /> by <span className="text-gray-300 font-medium">Your Name</span>
+            Made with <Heart size={14} className="text-red-500 fill-red-500" /> by <span className="text-gray-300 font-medium">Humain Islam Rabbi</span>
           </p>
         </div>
       </div>
